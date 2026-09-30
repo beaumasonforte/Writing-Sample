@@ -11,7 +11,7 @@ Beyond strict documentation, I leverage my long-standing creative writing abilit
 * **Style:** Casual, narrative-driven, creative, and highly engaging.
 * **Key Skills Demonstrated:** SEO optimization (Targeted H2 headers, snippet optimization), compelling storytelling hooks, and creative technology translation for public audiences.
 
-### 2. [Enterprise Documentation Series — Zoom Audio](./Enterprise%20Documentation%20Series%20-%20Zoom%20Audio...)
+### 2. [Enterprise Documentation Series — Zoom Audio](./Enterprise%20Documentation%20Series%20-%20Zoom%20Audio%20Troubleshooting%20Guide)
 * **Content Category:** Internal Corporate Communication & Technical SOP
 * **Style:** Formal, structured, and action-oriented. 
 * **Key Skills Demonstrated:** User Interface (UI) documentation, cross-referencing visual figures, clear step-by-step formatting, and accessible employee training design.

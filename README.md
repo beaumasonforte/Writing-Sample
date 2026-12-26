@@ -6,7 +6,7 @@ Beyond strict documentation, I leverage my long-standing creative writing abilit
 
 ## Portfolio Contents
 
-### 1. [IT Operations & NOC SOP Suite — NexusCloud](./IT%20Operations%20%26%20NOC%20SOPs%20-%20NexusCloud)
+### 1. [IT Operations & NOC SOP Suite — BeauCloud](./IT%20Operations%20%26%20NOC%20SOPs%20-%20BeauCloud)
 * **Content Category:** Multi-Document IT Service Desk & NOC Runbook Suite
 * **Style:** Formal, procedural, and SLA-driven.
 * **Key Skills Demonstrated:** Modular docs-as-code architecture, contract-tiered access matrices, rapid security offboarding (<15 min SLA), and P1–P3 incident escalation workflows.
